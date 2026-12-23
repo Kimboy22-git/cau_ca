@@ -1,0 +1,5 @@
+__pycache__/
+.DS_Store
+Thumbs.db
+tests/*.png
+tests/save_*.txt
